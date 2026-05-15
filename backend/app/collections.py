@@ -1,0 +1,7 @@
+CUSTOMER_SEGMENTS = "customer_segments"
+GENRES = "genres"
+ACTORS = "actors"
+CUSTOMERS = "customers"
+MOVIES = "movies"
+ACTIVITIES = "activities"
+SALES = "sales"
